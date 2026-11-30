@@ -264,7 +264,7 @@ export default function GalleryPage() {
             <div className="flex items-center justify-between bg-[#211d19] px-5 py-4 text-white">
               <div>
                 <p className="text-[9px] tracking-[0.3em] text-[#d7b77a]">XTARLOVE COLLECTION</p>
-                <p className="mt-1 text-xs text-white/70">{selectedIndex + 1} OF {filteredDesigns.length}</p>
+               <p className="mt-1 text-xs text-white/70">{(selectedIndex ?? 0) + 1} OF {filteredDesigns.length}</p>
               </div>
               <button type="button" onClick={() => setSelectedIndex(null)} aria-label="Close image preview" className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 text-2xl transition hover:bg-white hover:text-black">
                 ×
